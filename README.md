@@ -51,6 +51,7 @@ The curriculum is organized into five phases, progressing from Windows Server fu
 | 09 | PowerShell Logging Investigation | Completed | [View](https://github.com/deeworkplace/windows-server-active-directory-labs/blob/main/labs/09-powershell-logging-investigation.md) |
 | 10 | Windows Security Auditing | Completed | [View](https://github.com/deeworkplace/windows-server-active-directory-labs/blob/main/labs/10-windows-security-auditing.md) |
 | 11 | Account Lockout and Password Policies | Completed | [View](https://github.com/deeworkplace/windows-server-active-directory-labs/blob/main/labs/11-account-lockout-and-password-policies.md) |
+| 11b| Account Lockout Support Scenario | Completed | [View](https://github.com/deeworkplace/windows-server-active-directory-labs/blob/main/labs/16-active-directory-file-permissions-and-departmental-access.md) |
 | 12 | Windows Account Management Auditing | Completed | [View](https://github.com/deeworkplace/windows-server-active-directory-labs/blob/main/labs/12-windows-account-management-auditing.md) |
 | 13 | Advanced Group Policy Security Settings | Completed | [View](https://github.com/deeworkplace/windows-server-active-directory-labs/blob/main/labs/13-advanced-group-policy-security-settings.md) |
 
